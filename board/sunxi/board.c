@@ -51,6 +51,7 @@
 #include <sy8106a.h>
 #include <asm/setup.h>
 #include <status_led.h>
+#include <usb.h>
 
 DECLARE_GLOBAL_DATA_PTR;
 
@@ -678,6 +679,13 @@ int g_dnl_board_usb_cable_connected(void)
 
 	return sun4i_usb_phy_vbus_detect(&phy);
 }
+
+int board_usb_init(int index, enum usb_init_type init)
+{
+    g_dnl_board_usb_cable_connected();
+    return 0;
+}
+
 #endif /* CONFIG_USB_GADGET */
 
 #ifdef CONFIG_SERIAL_TAG

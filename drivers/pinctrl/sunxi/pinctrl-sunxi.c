@@ -614,7 +614,7 @@ static const struct sunxi_pinctrl_function sun20i_d1_pinctrl_functions[] = {
 #endif
 	{ "uart1",	2 },	/* PG6-PG7 */
 	{ "uart2",	7 },	/* PB0-PB1 */
-	{ "uart3",	7 },	/* PB6-PB7 */
+	{ "uart3",	5 },	/* PG8-PG9 */
 };
 
 static const struct sunxi_pinctrl_desc __maybe_unused sun20i_d1_pinctrl_desc = {

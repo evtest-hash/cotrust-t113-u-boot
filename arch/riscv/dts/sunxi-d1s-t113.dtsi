@@ -122,7 +122,7 @@
 
 			/omit-if-no-ref/
 			spi0_pins: spi0-pins {
-				pins = "PC2", "PC3", "PC4", "PC5";
+				pins = "PC2", "PC3", "PC4", "PC5", "PC6", "PC7";
 				function = "spi0";
 			};
 
@@ -141,6 +141,12 @@
 			/omit-if-no-ref/
 			uart3_pb_pins: uart3-pb-pins {
 				pins = "PB6", "PB7";
+				function = "uart3";
+			};
+
+			/omit-if-no-ref/
+			uart3_pg_pins: uart3-pg-pins {
+				pins = "PG8", "PG9";
 				function = "uart3";
 			};
 		};
